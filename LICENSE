@@ -1,0 +1,20 @@
+FDEHandbook uses a dual license, split by content type:
+
+- Content — everything under `handbook/`, `case-studies/`, `meta/`, plus the
+  top-level `README.md` and `CONTRIBUTING.md` — is licensed under the
+  Creative Commons Attribution-ShareAlike 4.0 International License
+  (CC BY-SA 4.0). See LICENSE-CONTENT for the full text.
+
+- Code and templates — everything under `templates/` and any inline code
+  snippets in articles — is licensed under the MIT License.
+  See LICENSE-CODE for the full text.
+
+In plain terms:
+
+- You can use this material commercially, modify it, and redistribute it.
+- If you redistribute content, you must attribute the source and share
+  derivative works under the same CC BY-SA 4.0 license.
+- If you use a template or code snippet in your own work, no attribution
+  is required.
+
+If a file's scope is ambiguous, default to CC BY-SA 4.0.

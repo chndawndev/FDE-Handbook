@@ -73,7 +73,7 @@ Yes, please. See [`CONTRIBUTING.md`](CONTRIBUTING.md) for how. The short version
 
 - Found a gap? Open an issue using the "new topic" template.
 - Found a mistake? Open an issue using the "correction" template, or send a PR.
-- Want to write something? Read [`meta/style-guide.md`](meta/style-guide.md) first, then send a PR.
+- Want to write something? Read [`style-guide.md`](style-guide.md) first, then send a PR.
 
 Translations into other languages are welcome under `<lang>/` subdirectories (e.g., `zh/`, `ja/`). Maintainers don't actively maintain non-English versions, but we'll merge well-organized translation PRs.
 

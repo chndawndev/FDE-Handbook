@@ -74,7 +74,7 @@ Case studies are the most valuable and the most sensitive content in the handboo
 
 1. Fork the repo.
 2. Create a branch with a descriptive name (`add-discovery-questionnaire`, `fix-broken-link-in-rag-article`, etc.).
-3. Make your changes. Follow [`meta/style-guide.md`](meta/style-guide.md).
+3. Make your changes. Follow [`style-guide.md`](style-guide.md).
 4. Open a PR. Fill in the PR template.
 5. A maintainer will review within ~1 week. Expect editorial feedback — this handbook has a quality bar.
 6. Revise based on feedback. Once approved, the maintainer will merge.
@@ -83,7 +83,7 @@ For substantial articles, expect 2–3 rounds of revision. This is normal and is
 
 ## Style and quality bar
 
-Before you submit, read [`meta/style-guide.md`](meta/style-guide.md). The short version:
+Before you submit, read [`style-guide.md`](style-guide.md). The short version:
 
 - Write for a working engineer in a hurry. Get to the point.
 - Show, don't tell. Concrete examples over abstract claims.
